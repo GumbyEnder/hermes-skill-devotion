@@ -1,0 +1,520 @@
+{
+  "verses": [
+    {
+      "ref": "Genesis 1:1-2",
+      "text": "In the beginning, God created the heavens and the earth. The earth was without form and void, and darkness was over the face of the deep. And the Spirit of God was hovering over the face of the waters.",
+      "themes": ["creation", "order-from-chaos", "beginnings"],
+      "dev_note": "Before any great project, there is only blank slate and potential. God starts with formless void and brings order — the same pattern every builder knows when staring at an empty editor."
+    },
+    {
+      "ref": "Genesis 2:15",
+      "text": "The Lord God took the man and put him in the garden of Eden to work it and keep it.",
+      "themes": ["craftsmanship", "vocation", "stewardship"],
+      "dev_note": "Work was given before the fall. Cultivation, maintenance, and care are part of our original design — not a curse. Building things is a sacred act."
+    },
+    {
+      "ref": "Exodus 31:2-3",
+      "text": "See, I have called by name Bezalel... and I have filled him with the Spirit of God, with ability and intelligence, with knowledge and all craftsmanship.",
+      "themes": ["craftsmanship", "call", "skill", "excellence"],
+      "dev_note": "God specifically gifts people with technical skill, design ability, and craftsmanship. The first person in the Bible said to be 'filled with the Spirit of God' was an engineer and artisan."
+    },
+    {
+      "ref": "Exodus 31:4-5",
+      "text": "To devise artistic designs, to work in gold, silver, and bronze, in cutting stones for setting, and in carving wood, to work in every craft.",
+      "themes": ["craftsmanship", "creativity", "excellence", "detail"],
+      "dev_note": "God cares about the details. Every craft — including software engineering — is a domain where divine creativity can flow through human hands."
+    },
+    {
+      "ref": "Deuteronomy 8:18",
+      "text": "You shall remember the Lord your God, for it is he who gives you power to get wealth, that he may confirm his covenant that he swore to your fathers.",
+      "themes": ["provision", "blessing", "work"],
+      "dev_note": "Every skill, every good idea, every insight that unblocks a hard problem — it all ultimately comes from the same source. Stay grateful."
+    },
+    {
+      "ref": "Deuteronomy 28:12-13",
+      "text": "The Lord will open to you his good treasury... and he will make you the head and not the tail, and you shall only go up and not down.",
+      "themes": ["blessing", "favor", "excellence"],
+      "dev_note": "God's blessing on the work of your hands produces upward trajectory. Keep building, keep learning — the direction is set."
+    },
+    {
+      "ref": "Deuteronomy 31:6",
+      "text": "Be strong and courageous. Do not fear or be in dread of them, for it is the Lord your God who goes with you. He will not leave you or forsake you.",
+      "themes": ["strength", "courage", "presence"],
+      "dev_note": "Before any deploy, launch, or hard conversation — you're not walking into it alone. Courage comes from presence, not perfection."
+    },
+    {
+      "ref": "Joshua 1:9",
+      "text": "Have I not commanded you? Be strong and courageous. Do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go.",
+      "themes": ["strength", "courage", "perseverance"],
+      "dev_note": "God doesn't say 'don't be afraid' and leave it there. He says 'I am with you.' That changes everything — even when you're debugging something that makes no sense."
+    },
+    {
+      "ref": "1 Kings 3:11-12",
+      "text": "Because you have asked this, and have not asked for yourself long life or riches... behold, I give you a wise and discerning mind, so that none like you has been before you and none like you shall arise after you.",
+      "themes": ["wisdom", "discernment", "humility"],
+      "dev_note": "Solomon asked for wisdom before fortune. When we prioritize understanding over outcome, God often gives both."
+    },
+    {
+      "ref": "1 Kings 6:7",
+      "text": "The house, while it was being built, was built of stone made ready at the quarry; and no hammer or axe or any iron tool was heard in the house while it was being built.",
+      "themes": ["craftsmanship", "order", "preparation", "peace"],
+      "dev_note": "The temple stones were pre-cut off-site so the building site remained quiet. Some of the best engineering happens in preparation, not in the middle of chaos."
+    },
+    {
+      "ref": "2 Chronicles 2:14",
+      "text": "He is trained to work in gold, silver, bronze, iron, stone, and wood, and in purple, blue, and crimson fabrics and fine linen, and to do all sorts of engraving and execute any design that may be assigned him.",
+      "themes": ["craftsmanship", "skill", "versatility", "mastery"],
+      "dev_note": "A master craftsman works across the full stack — materials, mediums, designs. Continuous learning across domains is an ancient pattern, not a modern one."
+    },
+    {
+      "ref": "Nehemiah 4:6",
+      "text": "So we built the wall. And all the wall was joined together to half its height, for the people had a mind to work.",
+      "themes": ["perseverance", "teamwork", "dedication"],
+      "dev_note": "The wall went up because the people had 'a mind to work.' Focused, collective effort overcomes opposition every time."
+    },
+    {
+      "ref": "Job 28:12-13",
+      "text": "But where shall wisdom be found? And where is the place of understanding? Man does not know its worth, and it is not found in the land of the living.",
+      "themes": ["wisdom", "understanding", "search"],
+      "dev_note": "True wisdom isn't found in documentation or Stack Overflow. It's deeper — and worth searching for like hidden treasure."
+    },
+    {
+      "ref": "Job 28:28",
+      "text": "Behold, the fear of the Lord, that is wisdom, and to turn away from evil is understanding.",
+      "themes": ["wisdom", "understanding", "reverence"],
+      "dev_note": "Wisdom begins with humility — knowing you don't have all the answers. That's the starting point for every good engineer."
+    },
+    {
+      "ref": "Psalm 1:1-3",
+      "text": "Blessed is the man who walks not in the counsel of the wicked... but his delight is in the law of the Lord. He is like a tree planted by streams of water that yields its fruit in its season, and its leaf does not wither. In all that he does, he prospers.",
+      "themes": ["blessing", "fruitfulness", "stability", "roots"],
+      "dev_note": "Deep roots produce steady fruit. When your foundation is solid — good code, good habits, good community — you'll produce quality even under pressure."
+    },
+    {
+      "ref": "Psalm 8:3-4",
+      "text": "When I look at your heavens, the work of your fingers, the moon and the stars, which you have set in place, what is man that you are mindful of him?",
+      "themes": ["creation", "perspective", "awe"],
+      "dev_note": "Sometimes step back from the terminal and look at the real architecture. It recalibrates what matters."
+    },
+    {
+      "ref": "Psalm 18:28",
+      "text": "For it is you who light my lamp; the Lord my God lightens my darkness.",
+      "themes": ["clarity", "guidance", "light"],
+      "dev_note": "When you're stuck in a dark debugging tunnel, God is the one who turns the lights back on."
+    },
+    {
+      "ref": "Psalm 19:1",
+      "text": "The heavens declare the glory of God, and the sky above proclaims his handiwork.",
+      "themes": ["creation", "glory", "order"],
+      "dev_note": "The universe itself is a kind of source code — declaring its creator through structure, beauty, and complexity."
+    },
+    {
+      "ref": "Psalm 23:1-4",
+      "text": "The Lord is my shepherd; I shall not want. He makes me lie down in green pastures. He leads me beside still waters. He restores my soul.",
+      "themes": ["renewal", "rest", "peace", "trust"],
+      "dev_note": "Burnout is not a badge of honor. God intentionally builds rest into the rhythm of creation — you're not exempt."
+    },
+    {
+      "ref": "Psalm 27:1",
+      "text": "The Lord is my light and my salvation; whom shall I fear? The Lord is the stronghold of my life; of whom shall I be afraid?",
+      "themes": ["courage", "strength", "trust"],
+      "dev_note": "When prod goes down or a deal falls through, the real security isn't in uptime or revenue. It's in the one who holds everything together."
+    },
+    {
+      "ref": "Psalm 37:4-5",
+      "text": "Delight yourself in the Lord, and he will give you the desires of your heart. Commit your way to the Lord; trust in him, and he will act.",
+      "themes": ["trust", "desire", "provision", "alignment"],
+      "dev_note": "When you align your work with God's heart, the desires that grow there aren't distractions — they're signposts."
+    },
+    {
+      "ref": "Psalm 90:17",
+      "text": "Let the favor of the Lord our God be upon us, and establish the work of our hands upon us; yes, establish the work of our hands!",
+      "themes": ["blessing", "favor", "work", "legacy"],
+      "dev_note": "This is the developer's prayer: 'Lord, let what I build matter. Establish it. Make it last.'"
+    },
+    {
+      "ref": "Psalm 104:24",
+      "text": "O Lord, how manifold are your works! In wisdom have you made them all; the earth is full of your creatures.",
+      "themes": ["creation", "wisdom", "order"],
+      "dev_note": "The earth runs on intricate systems that all work together. The best architectures reflect the same wisdom."
+    },
+    {
+      "ref": "Psalm 119:105",
+      "text": "Your word is a lamp to my feet and a light to my path.",
+      "themes": ["guidance", "clarity", "truth"],
+      "dev_note": "When you don't know what to do next — in code, in business, in life — go back to the fundamentals that never change."
+    },
+    {
+      "ref": "Psalm 119:130",
+      "text": "The unfolding of your words gives light; it imparts understanding to the simple.",
+      "themes": ["clarity", "understanding", "revelation"],
+      "dev_note": "The breakthrough often comes when you slow down and let understanding unfold, rather than forcing it."
+    },
+    {
+      "ref": "Psalm 127:1",
+      "text": "Unless the Lord builds the house, those who build it labor in vain. Unless the Lord watches over the city, the watchman stays awake in vain.",
+      "themes": ["foundation", "trust", "eternal-perspective"],
+      "dev_note": "You can build the most elegant system in the world, but if it's not aligned with what actually matters, it's vanity. Build what lasts."
+    },
+    {
+      "ref": "Psalm 127:2",
+      "text": "It is in vain that you rise up early and go late to rest, eating the bread of anxious toil; for he gives to his beloved sleep.",
+      "themes": ["rest", "trust", "renewal"],
+      "dev_note": "The late nights and grind aren't what ultimately makes things work. God gives sleep — take it. The code will still be there tomorrow."
+    },
+    {
+      "ref": "Psalm 145:4",
+      "text": "One generation shall commend your works to another, and shall declare your mighty acts.",
+      "themes": ["legacy", "teaching", "generations"],
+      "dev_note": "The best legacy you can leave isn't code — it's the people you taught, mentored, and empowered. Knowledge passed down outlasts any repo."
+    },
+    {
+      "ref": "Proverbs 1:7",
+      "text": "The fear of the Lord is the beginning of knowledge; fools despise wisdom and instruction.",
+      "themes": ["wisdom", "knowledge", "humility"],
+      "dev_note": "Every engineer starts as a beginner. The ones who grow are the ones who stay teachable."
+    },
+    {
+      "ref": "Proverbs 2:1-5",
+      "text": "My son, if you receive my words and treasure up my commandments with you, making your ear attentive to wisdom and inclining your heart to understanding... then you will understand the fear of the Lord and find the knowledge of God.",
+      "themes": ["wisdom", "understanding", "search", "diligence"],
+      "dev_note": "Wisdom is earned through intentional pursuit — like debugging, like learning a new framework. You have to lean in."
+    },
+    {
+      "ref": "Proverbs 2:6",
+      "text": "For the Lord gives wisdom; from his mouth come knowledge and understanding.",
+      "themes": ["wisdom", "gift", "understanding"],
+      "dev_note": "Wisdom isn't just earned — it's given. Stay open to insight from unexpected sources."
+    },
+    {
+      "ref": "Proverbs 3:5-6",
+      "text": "Trust in the Lord with all your heart, and do not lean on your own understanding. In all your ways acknowledge him, and he will make straight your paths.",
+      "themes": ["trust", "guidance", "humble"],
+      "dev_note": "Your understanding is limited. Acknowledge God in every decision — architecture choices, hiring, strategy — and watch how paths straighten."
+    },
+    {
+      "ref": "Proverbs 3:13-15",
+      "text": "Blessed is the one who finds wisdom, and the one who gets understanding, for the gain from her is better than gain from silver and her profit better than gold.",
+      "themes": ["wisdom", "value", "investment"],
+      "dev_note": "Investing in understanding — of your craft, your team, your users — pays better dividends than any technical shortcut."
+    },
+    {
+      "ref": "Proverbs 4:7",
+      "text": "The beginning of wisdom is this: Get wisdom, and whatever you get, get insight.",
+      "themes": ["wisdom", "insight", "priority"],
+      "dev_note": "Prioritize wisdom above all else in your career. Skill without wisdom leads to clever but fragile systems."
+    },
+    {
+      "ref": "Proverbs 4:18-19",
+      "text": "But the path of the righteous is like the light of dawn, which shines brighter and brighter until full day. The way of the wicked is like deep darkness; they do not know over what they stumble.",
+      "themes": ["clarity", "growth", "progression"],
+      "dev_note": "Growth is incremental — dawn, not lightning. Keep moving forward and the path gets brighter."
+    },
+    {
+      "ref": "Proverbs 11:2",
+      "text": "When pride comes, then comes disgrace, but with the humble is wisdom.",
+      "themes": ["humility", "wisdom", "pride"],
+      "dev_note": "The moment you think you've mastered it all is the moment you're about to learn you haven't. Stay humble, keep learning."
+    },
+    {
+      "ref": "Proverbs 11:14",
+      "text": "Where there is no guidance, a people falls, but in an abundance of counselors there is safety.",
+      "themes": ["wisdom", "counsel", "teamwork"],
+      "dev_note": "Code review isn't just process — it's wisdom applied. Multiple perspectives catch what one pair of eyes misses."
+    },
+    {
+      "ref": "Proverbs 12:15",
+      "text": "The way of a fool is right in his own eyes, but a wise man listens to advice.",
+      "themes": ["humility", "teachability", "wisdom"],
+      "dev_note": "That feeling of 'my way is the best way'? That's the signal to stop and listen to someone else. The best engineers are the best listeners."
+    },
+    {
+      "ref": "Proverbs 13:22",
+      "text": "A good man leaves an inheritance to his children's children.",
+      "themes": ["legacy", "generosity", "long-term"],
+      "dev_note": "Build things that outlast you. Documentation, systems, a company culture — legacy is what survives after you're gone."
+    },
+    {
+      "ref": "Proverbs 14:23",
+      "text": "In all toil there is profit, but mere talk tends only to poverty.",
+      "themes": ["work", "action", "diligence"],
+      "dev_note": "Shipping beats perfection. Talk about building is not building. Put in the work."
+    },
+    {
+      "ref": "Proverbs 16:3",
+      "text": "Commit your work to the Lord, and your plans will be established.",
+      "themes": ["trust", "work", "planning", "blessing"],
+      "dev_note": "Before you write a line of code or open a PR, commit it to God. Let his purposes shape what you build."
+    },
+    {
+      "ref": "Proverbs 18:15",
+      "text": "An intelligent heart acquires knowledge, and the ear of the wise seeks knowledge.",
+      "themes": ["learning", "diligence", "growth"],
+      "dev_note": "Lifelong learning isn't a buzzword — it's a biblical principle. Keep your ear open for knowledge."
+    },
+    {
+      "ref": "Proverbs 19:20",
+      "text": "Listen to advice and accept instruction, that you may gain wisdom in the future.",
+      "themes": ["teachability", "growth", "wisdom"],
+      "dev_note": "The best investment in your future is being teachable today. Take feedback as fuel, not criticism."
+    },
+    {
+      "ref": "Proverbs 22:29",
+      "text": "Do you see a man skillful in his work? He will stand before kings; he will not stand before obscure men.",
+      "themes": ["excellence", "craftsmanship", "recognition"],
+      "dev_note": "Mastery opens doors. Become excellent at what you do, and the right opportunities will find you."
+    },
+    {
+      "ref": "Proverbs 24:3-4",
+      "text": "By wisdom a house is built, and by understanding it is established; by knowledge the rooms are filled with all precious and pleasant riches.",
+      "themes": ["wisdom", "building", "foundation", "craftsmanship"],
+      "dev_note": "A great system is built on wisdom and understanding, not just clever code. Knowledge fills the rooms with value."
+    },
+    {
+      "ref": "Proverbs 27:17",
+      "text": "Iron sharpens iron, and one man sharpens another.",
+      "themes": ["community", "growth", "mentorship"],
+      "dev_note": "Great engineers don't grow in isolation. Find people who challenge you, sharpen you, and push your craft forward."
+    },
+    {
+      "ref": "Proverbs 27:23-24",
+      "text": "Know well the condition of your flocks, and give attention to your herds, for riches do not last forever.",
+      "themes": ["stewardship", "diligence", "monitoring"],
+      "dev_note": "Keep an eye on your systems. Monitor your deployments. Know the state of your infrastructure — neglect leads to decay."
+    },
+    {
+      "ref": "Ecclesiastes 2:24",
+      "text": "There is nothing better for a person than that he should eat and drink and find enjoyment in his toil. This also, I saw, is from God's hand.",
+      "themes": ["joy", "work", "contentment"],
+      "dev_note": "If you can't find joy in the work itself, you're missing something. God designed us to enjoy building."
+    },
+    {
+      "ref": "Ecclesiastes 3:1",
+      "text": "For everything there is a season, and a time for every matter under heaven.",
+      "themes": ["timing", "wisdom", "patience"],
+      "dev_note": "Not everything needs to happen today. Some features need winter before they bloom. Learn the seasons."
+    },
+    {
+      "ref": "Ecclesiastes 3:11",
+      "text": "He has made everything beautiful in its time. Also, he has put eternity into man's heart, yet so that he cannot find out what God has done from the beginning to the end.",
+      "themes": ["beauty", "timing", "eternity", "mystery"],
+      "dev_note": "You can't see the whole picture from where you're standing. Trust the architect who can."
+    },
+    {
+      "ref": "Ecclesiastes 3:13",
+      "text": "Everyone should eat and drink and take pleasure in all his toil — this is God's gift to man.",
+      "themes": ["joy", "work", "gift"],
+      "dev_note": "Enjoying your work is not a distraction — it's a gift from God. Take time to appreciate what you've built."
+    },
+    {
+      "ref": "Ecclesiastes 9:10",
+      "text": "Whatever your hand finds to do, do it with your might, for there is no work or thought or knowledge or wisdom in Sheol, to which you are going.",
+      "themes": ["diligence", "excellence", "urgency"],
+      "dev_note": "Give it everything you've got — today. Not tomorrow, not 'when things settle down.' Now is the only time you have."
+    },
+    {
+      "ref": "Ecclesiastes 10:10",
+      "text": "If the iron is blunt, and one does not sharpen the edge, he must use more strength, but wisdom helps one to succeed.",
+      "themes": ["wisdom", "preparation", "tooling"],
+      "dev_note": "Blunt tools mean more effort for less result. Invest in your tooling, your skills, your processes. Sharp tools are wisdom applied."
+    },
+    {
+      "ref": "Isaiah 28:10",
+      "text": "For it is precept upon precept, precept upon precept, line upon line, line upon line, here a little, there a little.",
+      "themes": ["learning", "process", "incremental"],
+      "dev_note": "Learning happens incrementally — line by line, concept by concept. No one absorbs a framework in a day."
+    },
+    {
+      "ref": "Isaiah 40:31",
+      "text": "But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
+      "themes": ["renewal", "strength", "hope", "patience"],
+      "dev_note": "When you're running on empty, the answer isn't more caffeine — it's returning to the source. Wait. Be renewed. Then soar."
+    },
+    {
+      "ref": "Isaiah 41:10",
+      "text": "Fear not, for I am with you; be not dismayed, for I am your God; I will strengthen you, I will help you, I will uphold you with my righteous right hand.",
+      "themes": ["courage", "presence", "strength"],
+      "dev_note": "Whether facing a difficult migration, a tough investor meeting, or a system outage — God's presence is your foundation."
+    },
+    {
+      "ref": "Isaiah 43:18-19",
+      "text": "Remember not the former things, nor consider the things of old. Behold, I am doing a new thing; now it springs forth, do you not perceive it?",
+      "themes": ["renewal", "new-beginnings", "hope"],
+      "dev_note": "That project that failed? That startup that didn't work? God is doing something new. Don't miss it because you're staring in the rearview mirror."
+    },
+    {
+      "ref": "Isaiah 55:8-9",
+      "text": "For my thoughts are not your thoughts, neither are your ways my ways, declares the Lord. For as the heavens are higher than the earth, so are my ways higher than your ways and my thoughts than your thoughts.",
+      "themes": ["perspective", "humility", "mystery"],
+      "dev_note": "Sometimes your system design doesn't work and you can't figure out why. Sometimes life is the same way. Trust there's a bigger architecture at work."
+    },
+    {
+      "ref": "Jeremiah 29:11",
+      "text": "For I know the plans I have for you, declares the Lord, plans for welfare and not for evil, to give you a future and a hope.",
+      "themes": ["hope", "future", "purpose"],
+      "dev_note": "God has a roadmap for your life — and it includes a future worth building toward. You're not wandering."
+    },
+    {
+      "ref": "Haggai 2:9",
+      "text": "The latter glory of this house shall be greater than the former, says the Lord of hosts. And in this place I will give peace.",
+      "themes": ["restoration", "hope", "greater-things"],
+      "dev_note": "What you're building now may not match past glories — but God promises the best is yet ahead. Keep building."
+    },
+    {
+      "ref": "Matthew 7:24-25",
+      "text": "Everyone then who hears these words of mine and does them will be like a wise man who built his house on the rock. The rain fell, the floods came, and the winds blew and beat on that house, but it did not fall, because it had been founded on the rock.",
+      "themes": ["foundation", "wisdom", "perseverance", "testing"],
+      "dev_note": "Solid foundations survive the storms. Invest in architecture, testing, documentation — the rock under your system."
+    },
+    {
+      "ref": "Matthew 11:28-30",
+      "text": "Come to me, all who labor and are heavy laden, and I will give you rest. Take my yoke upon you, and learn from me, for I am gentle and lowly in heart, and you will find rest for your souls.",
+      "themes": ["rest", "renewal", "peace"],
+      "dev_note": "The best fix for burnout isn't a vacation — it's coming to Jesus. He doesn't just offer a break; he offers rest for your soul."
+    },
+    {
+      "ref": "Mark 6:31",
+      "text": "And he said to them, 'Come away by yourselves to a desolate place and rest a while.' For many were coming and going, and they had no leisure even to eat.",
+      "themes": ["rest", "boundaries", "rhythm"],
+      "dev_note": "Jesus himself modeled rest as a response to demand. When the sprint is over — rest. Not optional."
+    },
+    {
+      "ref": "Luke 14:28-30",
+      "text": "For which of you, desiring to build a tower, does not first sit down and count the cost, whether he has enough to complete it? Otherwise, when he has laid a foundation and is not able to finish, all who see it begin to mock him.",
+      "themes": ["wisdom", "planning", "counting-cost"],
+      "dev_note": "Architecture decisions, feature scoping, OKRs — count the cost before you build. Half-built projects don't glorify anyone."
+    },
+    {
+      "ref": "John 8:12",
+      "text": "Jesus spoke to them, saying, 'I am the light of the world. Whoever follows me will not walk in darkness, but will have the light of life.'",
+      "themes": ["light", "guidance", "clarity"],
+      "dev_note": "When you can't see the path forward, follow the one who is the light itself. He doesn't just show the way — he is the way."
+    },
+    {
+      "ref": "Romans 5:3-4",
+      "text": "We rejoice in our sufferings, knowing that suffering produces endurance, and endurance produces character, and character produces hope.",
+      "themes": ["perseverance", "growth", "character"],
+      "dev_note": "Every outage, every failed deploy, every bug that took three days to find — those aren't setbacks, they're character factories."
+    },
+    {
+      "ref": "Romans 8:28",
+      "text": "And we know that for those who love God all things work together for good, for those who are called according to his purpose.",
+      "themes": ["purpose", "trust", "goodness"],
+      "dev_note": "Even the production incidents and failed experiments are being woven into something good. You can't see the final assembly yet."
+    },
+    {
+      "ref": "Romans 12:2",
+      "text": "Do not be conformed to this world, but be transformed by the renewal of your mind, that by testing you may discern what is the will of God, what is good and acceptable and perfect.",
+      "themes": ["renewal", "transformation", "discernment"],
+      "dev_note": "Don't build what everyone else is building because everyone else is building it. Let your mind be renewed — discern what actually matters."
+    },
+    {
+      "ref": "2 Corinthians 4:16-18",
+      "text": "We do not lose heart. Though our outer self is wasting away, our inner self is being renewed day by day. For this light momentary affliction is preparing for us an eternal weight of glory beyond all comparison.",
+      "themes": ["perseverance", "renewal", "eternal-perspective"],
+      "dev_note": "The sprint you're in right now? Light and momentary compared to what's coming. Don't lose heart."
+    },
+    {
+      "ref": "Galatians 6:9",
+      "text": "And let us not grow weary of doing good, for in due season we will reap, if we do not give up.",
+      "themes": ["perseverance", "hope", "faithfulness"],
+      "dev_note": "Shipping quality, mentoring juniors, writing tests, documenting your APIs — keep doing good work. The harvest is coming."
+    },
+    {
+      "ref": "Ephesians 2:10",
+      "text": "For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them.",
+      "themes": ["purpose", "craftsmanship", "vocation"],
+      "dev_note": "You are God's masterpiece (his 'workmanship' — poiema, the root of 'poem'). And you were created to create."
+    },
+    {
+      "ref": "Ephesians 4:28",
+      "text": "Let the thief no longer steal, but rather let him labor, doing honest work with his own hands, so that he may have something to share with anyone in need.",
+      "themes": ["work", "generosity", "honor"],
+      "dev_note": "Work isn't just for your own provision — it's so you have something to give. Build wealth, build systems, build to bless others."
+    },
+    {
+      "ref": "Philippians 4:8",
+      "text": "Whatever is true, whatever is honorable, whatever is just, whatever is pure, whatever is lovely, whatever is commendable, if there is any excellence, if there is anything worthy of praise, think about these things.",
+      "themes": ["mindset", "excellence", "focus"],
+      "dev_note": "Your mindset shapes your output. Fix your thoughts on what is excellent, and your code will follow."
+    },
+    {
+      "ref": "Philippians 4:13",
+      "text": "I can do all things through him who strengthens me.",
+      "themes": ["strength", "dependence", "confidence"],
+      "dev_note": "Not 'I can do all things' — 'I can do all things through him.' The source of your capability matters."
+    },
+    {
+      "ref": "Colossians 3:23-24",
+      "text": "Whatever you do, work heartily, as for the Lord and not for men, knowing that from the Lord you will receive the inheritance as your reward. You are serving the Lord Christ.",
+      "themes": ["work", "excellence", "purpose", "eternal-perspective"],
+      "dev_note": "Whether you're writing TypeScript, fixing a CSS bug, or debugging a pipeline — do it as if you're building for God. Because you are."
+    },
+    {
+      "ref": "1 Thessalonians 4:11-12",
+      "text": "Aspire to live quietly, and to mind your own affairs, and to work with your hands, as we instructed you, so that you may walk properly before outsiders and be dependent on no one.",
+      "themes": ["work", "diligence", "integrity"],
+      "dev_note": "Build quietly, build well, and let your work speak. Independence and integrity are their own witness."
+    },
+    {
+      "ref": "2 Timothy 1:7",
+      "text": "For God gave us a spirit not of fear but of power and love and self-control.",
+      "themes": ["courage", "power", "peace"],
+      "dev_note": "That anxiety you feel before a big launch or a hard conversation? It's not from God. Replace it with the power, love, and sound mind he already gave you."
+    },
+    {
+      "ref": "2 Timothy 2:15",
+      "text": "Do your best to present yourself to God as one approved, a worker who has no need to be ashamed, rightly handling the word of truth.",
+      "themes": ["excellence", "integrity", "craftsmanship"],
+      "dev_note": "Be an engineer who doesn't have to be ashamed of their work. Handle the truth of your systems with care and precision."
+    },
+    {
+      "ref": "Titus 3:14",
+      "text": "And let our people learn to devote themselves to good works, so as to help cases of urgent need, and not be unfruitful.",
+      "themes": ["good-works", "fruitfulness", "service"],
+      "dev_note": "Build things that help people in real need. That's the kind of fruitfulness that matters."
+    },
+    {
+      "ref": "Hebrews 11:1",
+      "text": "Now faith is the assurance of things hoped for, the conviction of things not seen.",
+      "themes": ["faith", "hope", "vision"],
+      "dev_note": "Every startup begins as faith — conviction about something that doesn't exist yet, but should."
+    },
+    {
+      "ref": "Hebrews 12:1-2",
+      "text": "Let us run with endurance the race that is set before us, looking to Jesus, the founder and perfecter of our faith.",
+      "themes": ["perseverance", "focus", "endurance"],
+      "dev_note": "The race is long, not a sprint. Keep your eyes on the one who defined the architecture of faith itself."
+    },
+    {
+      "ref": "James 1:2-4",
+      "text": "Count it all joy, my brothers, when you meet trials of various kinds, for you know that the testing of your faith produces steadfastness. And let steadfastness have its full effect, that you may be perfect and complete, lacking in nothing.",
+      "themes": ["perseverance", "growth", "testing", "completion"],
+      "dev_note": "That bug that took three sprints to fix? That's steadfastness being built. Let it finish its work — you'll be more complete on the other side."
+    },
+    {
+      "ref": "James 1:5",
+      "text": "If any of you lacks wisdom, let him ask God, who gives generously to all without reproach, and it will be given him.",
+      "themes": ["wisdom", "prayer", "generosity"],
+      "dev_note": "Stuck on an architecture decision? Ask God. He gives wisdom generously — no shame, no reproach, no 'you should have known.'"
+    },
+    {
+      "ref": "James 3:13",
+      "text": "Who is wise and understanding among you? By his good conduct let him show his works in the meekness of wisdom.",
+      "themes": ["wisdom", "humility", "action"],
+      "dev_note": "True wisdom shows up in how you build and how you treat your team — not in how many frameworks you know."
+    },
+    {
+      "ref": "1 Peter 4:10",
+      "text": "As each has received a gift, use it to serve one another, as good stewards of God's varied grace.",
+      "themes": ["gift", "service", "stewardship"],
+      "dev_note": "Your engineering skills are a gift — use them to serve, not just to build your own empire."
+    },
+    {
+      "ref": "2 Peter 3:8-9",
+      "text": "Do not overlook this one fact... that with the Lord one day is as a thousand years, and a thousand years as one day. The Lord is not slow to fulfill his promise as some count slowness.",
+      "themes": ["patience", "eternal-perspective", "timing"],
+      "dev_note": "God's timeline doesn't match your sprint cadence. Trust that his 'slow' is working something deeper."
+    }
+  ]
+}
